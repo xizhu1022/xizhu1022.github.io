@@ -34,6 +34,8 @@
       links:
         - name: Link
           url: https://arxiv.org/abs/2611.21885
+        - name: Project
+          url: https://www.jiajunfan.com/projects/self-rewriting/
 
     - title: "AEL: Agent Evolving Learning for Open-ended Environments"
       authors: "Wujiang Xu, Jiaojiao Han, Minghao Guo, Kai Mei, Xi Zhu, Han Zhang, Dimitris N. Metaxas"
