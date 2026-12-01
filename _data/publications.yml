@@ -28,6 +28,13 @@
       authors: "Xi Zhu, Zhuoqiao Shen, Ziqi Wang, Shuhang Lin, Minghao Guo, Yongfeng Zhang"
       venue: "Preprint."
 
+    - title: "Language Models Can Rewrite Their Own Weights"
+      authors: "Jiajun Fan, Neil He, Changyi Yang, Andy Mao, Xi Zhu, Chaoran Cheng, Kaiqu Liang, Shuaike Shen, Zetian Li, Ruihan Guo, Ge Liu"
+      venue: "arXiv:2611.21885."
+      links:
+        - name: Link
+          url: https://arxiv.org/abs/2611.21885
+
     - title: "AEL: Agent Evolving Learning for Open-ended Environments"
       authors: "Wujiang Xu, Jiaojiao Han, Minghao Guo, Kai Mei, Xi Zhu, Han Zhang, Dimitris N. Metaxas"
       venue: "In Findings of the 2026 Conference on Empirical Methods in Natural Language Processing (**EMNLP 2026**), 2026."
