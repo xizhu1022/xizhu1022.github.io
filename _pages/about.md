@@ -27,7 +27,6 @@ I am a third-year Ph.D. student in <a href='http://cs.rutgers.edu/'>Computer Sci
 
 # Selected Publications 
 
-(\* denotes equal contribution)
 {% for section in site.data.publications %}
 ## {{ section.section }}
 {% for paper in section.papers %}{% unless paper.hidden %}
