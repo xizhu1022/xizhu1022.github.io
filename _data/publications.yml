@@ -1,6 +1,8 @@
 # Publication list rendered on the homepage (_pages/about.md).
 # To add a paper, append an entry under the right section; "Xi Zhu" in the
-# authors string is automatically bolded/underlined by the page template.
+# authors string is automatically bolded by the page template.
+# The page shows only the **bolded** abbreviation in "venue" (plus the year
+# and "Findings of" when present); a venue without one is shown as written.
 # Entries render in file order. Add "hidden: true" to keep an entry here
 # without showing it on the page.
 - section: RAG and LLM Agents
@@ -123,6 +125,7 @@
           url: https://github.com/agiresearch/PromptGFM
 
     - title: "MENDNet: Memory-Enhanced Dependency Network for Multistock Movement Prediction"
+      hidden: true # not shown on the homepage
       authors: "Che Liu, Zhi Zheng, Pengfei Luo, Xi Zhu, Tong Xu, Enhong Chen"
       venue: "In IEEE Transactions on Neural Networks and Learning Systems (**IEEE TNNLS**), 2026."
       links:
@@ -169,15 +172,6 @@
         - name: Code
           url: https://github.com/agiresearch/AgentRecSys
 
-    - title: "Token-level Collaborative Alignment for LLM-based Generative Recommendation"
-      authors: "Fake Lin, Binbin Hu, Zhi Zheng, Xi Zhu, Ziqi Liu, Zhiqiang Zhang, Jun Zhou, Tong Xu"
-      venue: "In Proceedings of the Web Conference 2026 (**WWW 2026**), 2026."
-      links:
-        - name: Link
-          url: https://arxiv.org/abs/2601.18457
-        - name: Code
-          url: https://github.com/critical88/TCA4Rec
-
     - title: "Multi-Behavior Recommendation with Personalized Directed Acyclic Behavior Graphs"
       authors: "Xi Zhu, Fake Lin, Ziwei Zhao, Tong Xu, Xiangyu Zhao, Zikai Yin, Xueying Li, Enhong Chen"
       venue: "In ACM Transactions on Information Systems (**ACM TOIS**), 2024."
@@ -186,6 +180,15 @@
           url: https://dl.acm.org/doi/10.1145/3696417
         - name: Code
           url: https://github.com/xizhu1022/DA-GCN
+
+    - title: "Token-level Collaborative Alignment for LLM-based Generative Recommendation"
+      authors: "Fake Lin, Binbin Hu, Zhi Zheng, Xi Zhu, Ziqi Liu, Zhiqiang Zhang, Jun Zhou, Tong Xu"
+      venue: "In Proceedings of the Web Conference 2026 (**WWW 2026**), 2026."
+      links:
+        - name: Link
+          url: https://arxiv.org/abs/2601.18457
+        - name: Code
+          url: https://github.com/critical88/TCA4Rec
 
     - title: "Knowledge Graph Pruning for Recommendation"
       authors: "Fake Lin, Xi Zhu, Ziwei Zhao, Deqiang Huang, Yu Yu, Xueying Li, Zhi Zheng, Tong Xu, Enhong Chen"

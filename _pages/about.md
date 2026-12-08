@@ -8,40 +8,42 @@ redirect_from:
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 <span class='anchor' id='about-me'></span>
 
 # Bio
 
-I am a third-year Ph.D. student in <a href='http://cs.rutgers.edu/'>Computer Science</a> at <a href='http://www.rutgers.edu/'>Rutgers University</a>, working with Prof. <a href='https://people.cs.rutgers.edu/~dnm/'>Dimitris N. Metaxas</a>. Recently, I am interested in LLM agents, retrieval-augmented generation, self-evolution, and recursive self-improvement.
-
-<a href='https://scholar.google.com/citations?user=_Ev2VPoAAAAJ&hl=en'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>
+I am a Ph.D. candidate in <a href='http://cs.rutgers.edu/'>Computer Science</a> at <a href='http://www.rutgers.edu/'>Rutgers University</a>, working with Prof. <a href='https://people.cs.rutgers.edu/~dnm/'>Dimitris N. Metaxas</a>. Recently, I am interested in LLM agents, retrieval-augmented generation, self-evolution, and recursive self-improvement.
 
 <p style="color: black;">I am currently seeking internship opportunities for Spring and Summer 2027. Feel free to connect, and check out my CV <a href='files/CV.pdf'>here</a> (Dec 2026).</p>
 
-# Selected Publications 
+# 📝 Selected Publications {#selected-publications}
 
 {% for section in site.data.publications %}
 ## {{ section.section }}
 {% for paper in section.papers %}{% unless paper.hidden %}
-- **{{ paper.title }}.** <br>{{ paper.authors | replace: "Xi Zhu", "<strong><u>Xi Zhu</u></strong>" }}. <br>{{ paper.venue }}{% for link in paper.links %} [[{{ link.name }}]]({{ link.url }}){% endfor %}
+{%- assign vp = paper.venue | split: "**" -%}
+{%- if vp.size > 1 -%}
+  {%- assign yr = paper.venue | split: ", " | last | remove: "." | strip -%}
+  {%- assign venue = vp[1] -%}
+  {%- unless venue contains yr -%}{%- assign venue = venue | append: " " | append: yr -%}{%- endunless -%}
+  {%- if paper.venue contains "Findings" -%}{%- assign venue = venue | prepend: "Findings of " -%}{%- endif -%}
+{%- else -%}
+  {%- assign venue = paper.venue | remove_first: "In " -%}
+  {%- assign lc = venue | slice: -1 -%}
+  {%- if lc == "." -%}{%- assign n = venue.size | minus: 1 -%}{%- assign venue = venue | slice: 0, n -%}{%- endif -%}
+{%- endif -%}
+- **{{ paper.title }}**<br>{{ paper.authors | replace: "Xi Zhu", "<strong>Xi Zhu</strong>" }}<br><span class="pub-venue">{{ venue }}</span>{% for link in paper.links %} [[{{ link.name }}]]({{ link.url }}){% endfor %}
 {% endunless %}{% endfor %}
 {% endfor %}
 
-# Education
-- **Ph.D. Student**, 2024 - present, <a href='http://www.rutgers.edu/'>Rutgers University</a>, New Brunswick, NJ. <br>**Major:** <a href='https://cs.rutgers.edu'>Computer Science</a>   <br>**Advisor**: Prof. <a href='https://people.cs.rutgers.edu/~dnm/'>Dimitris N. Metaxas</a>
+# 📖 Education {#education}
+- **Ph.D. Candidate**, 2024 - present, <a href='http://www.rutgers.edu/'>Rutgers University</a>, New Brunswick, NJ. <br>**Major:** <a href='https://cs.rutgers.edu'>Computer Science</a>   <br>**Advisor**: Prof. <a href='https://people.cs.rutgers.edu/~dnm/'>Dimitris N. Metaxas</a>
 
 - **M.E. Student**, 2020 - 2023, <a href='http://en.ustc.edu.cn/'>University of Science and Technology of China (USTC)</a>, Hefei, China. <br>**Major:** <a href='https://saids.ustc.edu.cn'>Computer Science (Data Science)</a>   <br>**Advisors**: Prof. <a href='http://staff.ustc.edu.cn/~cheneh/'>En-Hong Chen (IEEE Fellow)</a> and Prof. <a href='http://staff.ustc.edu.cn/~tongxu/'>Tong Xu</a><br>**Affiliation**: <a href='https://bigdata.ustc.edu.cn/'>State Key Laboratory of Cognitive Intelligence</a>
 
 - **B.E. Student**, 2016 - 2020, <a href='https://en.scu.edu.cn/'>Sichuan University (SCU)</a>, Chengdu, China. <br>**Major:** <a href='https://cs.scu.edu.cn'>Computer Science</a>
 
-# Internship Experiences
+# 💻 Internship Experiences {#internship-experiences}
 - **Research Scientist Intern**, TikTok, San Jose, CA, *May 2026 - August 2026* 
 
 - **Applied Scientist Intern**, Amazon, Seattle, WA, *May 2025 - August 2025* 
@@ -49,7 +51,7 @@ I am a third-year Ph.D. student in <a href='http://cs.rutgers.edu/'>Computer Sci
 - **Research Intern**, Alibaba, Hangzhou, China, *Dec 2021 - Nov 2023* 
 
 
-# Teaching Experiences
+# 🏫 Teaching Experiences {#teaching-experiences}
 - **Teaching Assistant**, CS535: Pattern Recognition: Theory and Applications, Rutgers University, *2026 Fall*
 
 - **Teaching Assistant**, CS527: Database System for Data Science, Rutgers University, *2025 Spring, 2026 Spring*
@@ -58,11 +60,11 @@ I am a third-year Ph.D. student in <a href='http://cs.rutgers.edu/'>Computer Sci
 
 - **Teaching Assistant**, 11179.01: Web Information Processing and Application, University of Science and Technology of China, *2021 Fall*
 
-# Academic Service
+# 🤝 Academic Service {#academic-service}
 - Reviewer: ACM TOIS, IEEE TKDE, IEEE TNNLS
 - PC Member: RecSys, WWW, KDD, SIGIR, NeurIPS, EMNLP
 
-# Honors and Awards
+# 🏅 Honors and Awards {#honors-and-awards}
 - National Scholarship, *Dec 2019*
 - Outstanding Undergraduate, *Jun 2020*
 - Meritorious Winner of Mathematical Contest in Modeling (MCM), COMAP, *Apr 2019*

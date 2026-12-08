@@ -1,5 +1,5 @@
-# Top navigation bar. Anchors must match the auto-generated heading ids
-# in _pages/about.md (kramdown lowercases the heading and hyphenates spaces).
+# Top navigation bar. Anchors must match the heading ids in _pages/about.md,
+# which are set explicitly with {#id} after each heading.
 main:
   - title: "Publications"
     url: "/#selected-publications"

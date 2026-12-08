@@ -107,3 +107,10 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+.page__content li:has(> .pub-venue) {
+    margin-bottom: .9em;
+}
+
+.pub-venue {
+    font-style: italic;
+}
