@@ -14,7 +14,7 @@ I am a Ph.D. candidate in <a href='http://cs.rutgers.edu/'>Computer Science</a> 
 
 My research focuses on LLM agents and retrieval-augmented generation, with a recent emphasis on self-evolution and recursive self-improvement.
 
-<p style="color: black;">I am currently seeking internship opportunities for Spring and Summer 2027. Feel free to connect, and check out my CV <a href='files/CV.pdf'>here</a> (Dec 2026).</p>
+<p style="color: black;">I am actively looking for <strong>full-time positions</strong> and <strong>research internships</strong> (Spring/Summer 2027), and would love to hear from you if there is a fit. My CV is available <a href='files/CV.pdf'>here</a> (Dec 2026).</p>
 
 # 📝 Selected Publications {#selected-publications}
 
