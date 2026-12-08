@@ -8,11 +8,11 @@ redirect_from:
   - /about.html
 ---
 
-<span class='anchor' id='about-me'></span>
+# About Me {#about-me}
 
-# Bio
+I am a Ph.D. candidate in <a href='http://cs.rutgers.edu/'>Computer Science</a> at <a href='http://www.rutgers.edu/'>Rutgers University</a>, working with Prof. <a href='https://people.cs.rutgers.edu/~dnm/'>Dimitris N. Metaxas</a>. Previously, I worked with Prof. <a href='http://www.yongfeng.me'>Yongfeng Zhang</a>. I was also a Research Scientist Intern at TikTok and an Applied Scientist Intern at Amazon. Before joining Rutgers, I received my M.E. and B.E. degrees from the <a href='http://en.ustc.edu.cn/'>University of Science and Technology of China (USTC)</a> and <a href='https://en.scu.edu.cn/'>Sichuan University (SCU)</a>, respectively, both in Computer Science.
 
-I am a Ph.D. candidate in <a href='http://cs.rutgers.edu/'>Computer Science</a> at <a href='http://www.rutgers.edu/'>Rutgers University</a>, working with Prof. <a href='https://people.cs.rutgers.edu/~dnm/'>Dimitris N. Metaxas</a>. Recently, I am interested in LLM agents, retrieval-augmented generation, self-evolution, and recursive self-improvement.
+My research focuses on LLM agents and retrieval-augmented generation, with a recent emphasis on self-evolution and recursive self-improvement.
 
 <p style="color: black;">I am currently seeking internship opportunities for Spring and Summer 2027. Feel free to connect, and check out my CV <a href='files/CV.pdf'>here</a> (Dec 2026).</p>
 
