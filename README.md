@@ -9,7 +9,7 @@ Personal academic homepage of Xi Zhu, served by GitHub Pages at
 - `_pages/about.md` — bio, education, experience, service, awards
 - `_data/publications.yml` — publication list (one YAML entry per paper;
   "Xi Zhu" in the authors string is highlighted automatically)
-- `files/` — CV and paper PDFs
+- `files/` — CV and paper PDFs; older CV versions go in `files/archive/`
 
 ## Citation badge
 
