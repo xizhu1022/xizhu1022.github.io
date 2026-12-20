@@ -62,7 +62,7 @@ My research focuses on LLM agents and retrieval-augmented generation, with a rec
 
 # 🤝 Academic Service {#academic-service}
 - Reviewer: ACM TOIS, IEEE TKDE, IEEE TNNLS
-- PC Member: RecSys, WWW, KDD, SIGIR, NeurIPS, EMNLP
+- PC Member: RecSys, WWW, KDD, SIGIR, NeurIPS, ICLR, EMNLP
 
 # 🏅 Honors and Awards {#honors-and-awards}
 - National Scholarship, *Dec 2019*
