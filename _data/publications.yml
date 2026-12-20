@@ -181,6 +181,10 @@
         - name: Code
           url: https://github.com/xizhu1022/DA-GCN
 
+    - title: "MosaicRec: Diagnosing Grounding and Set Construction in Recommendation Agents"
+      authors: "Zhiyi Shi, Xi Zhu, Kwan Kin Chan, Weijing Cheng, Ze Chen, Colin Zhuge-Mao, Bingxuan Li, Yuyang Ye, Shichao Zhu, Jimeng Sun, Quanzheng Li"
+      venue: "In Proceedings of the 15th International Conference on Learning Representations (**ICLR 2027**), 2027."
+
     - title: "Token-level Collaborative Alignment for LLM-based Generative Recommendation"
       authors: "Fake Lin, Binbin Hu, Zhi Zheng, Xi Zhu, Ziqi Liu, Zhiqiang Zhang, Jun Zhou, Tong Xu"
       venue: "In Proceedings of the Web Conference 2026 (**WWW 2026**), 2026."
