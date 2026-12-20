@@ -65,10 +65,9 @@ My current research focuses on LLMs, agentic AI, and reinforcement learning, wit
 - PC Member: RecSys, WWW, KDD, SIGIR, NeurIPS, ICLR, EMNLP
 
 # 🏅 Honors and Awards {#honors-and-awards}
-- National Scholarship, *Dec 2019*
-- Outstanding Undergraduate, *Jun 2020*
+- EMNLP 2026 Student Volunteer Award, *Sep 2026*
+- The AgentX Prize for Agent Architecture, *Aug 2025*
+- National Scholarship of China, *Dec 2019*
+- Outstanding Undergraduate of SCU, *Jun 2020*
+- First-class Freshman Academic Scholarship of USTC, *Oct 2020*
 - Meritorious Winner of Mathematical Contest in Modeling (MCM), COMAP, *Apr 2019*
-- First-class Freshman Academic Scholarship of USTC, *2020*
-- First-class Comprehensive Scholarship of SCU, *2019*
-- Second-class Comprehensive Scholarship of SCU (two times), *2017, 2018*
-- Third Prize, National Undergraduate Mathematics Competition of China, *Dec 2017*
